@@ -158,8 +158,7 @@
               "RelativeToolTip": "AeroFly\\DTOs\\Booking\\BookingCreateDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T13:54:14.716Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-19T13:54:14.716Z"
             },
             {
               "$type": "Document",
@@ -171,8 +170,7 @@
               "RelativeToolTip": "AeroFly\\Controllers\\SeatController.cs",
               "ViewState": "AgIAAC0AAAAAAAAAAAAuwEEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T13:52:36.544Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-19T13:52:36.544Z"
             },
             {
               "$type": "Document",
@@ -184,8 +182,7 @@
               "RelativeToolTip": "AeroFly\\Controllers\\Models\\Seat.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T13:51:49.362Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-19T13:51:49.362Z"
             },
             {
               "$type": "Document",
@@ -197,8 +194,7 @@
               "RelativeToolTip": "AeroFly\\Migrations\\20250819133338_new.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T13:33:39.668Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-19T13:33:39.668Z"
             },
             {
               "$type": "Document",
@@ -208,7 +204,7 @@
               "RelativeDocumentMoniker": "AeroFly\\Program.cs",
               "ToolTip": "C:\\Users\\OEM\\Downloads\\AERONew-backend-main\\AeroFly\\Program.cs",
               "RelativeToolTip": "AeroFly\\Program.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwBcAAAA9AAAAAAAAAA==",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwBcAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-19T13:31:45.643Z",
               "EditorCaption": ""
@@ -223,8 +219,7 @@
               "RelativeToolTip": "AeroFly\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-19T13:31:43.027Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-19T13:31:43.027Z"
             },
             {
               "$type": "Document",
@@ -356,8 +351,7 @@
               "RelativeToolTip": "AeroFly\\Repositories\\Interfaces\\IBookingRepository.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAowBIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-15T20:51:24.675Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-15T20:51:24.675Z"
             },
             {
               "$type": "Document",
@@ -369,8 +363,7 @@
               "RelativeToolTip": "AeroFly\\Repositories\\Implementations\\BookingRepo.cs",
               "ViewState": "AgIAABYAAAAAAAAAAAAgwDMAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-15T20:51:23.063Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-15T20:51:23.063Z"
             },
             {
               "$type": "Document",
@@ -382,8 +375,7 @@
               "RelativeToolTip": "AeroFly\\Controllers\\BookingController.cs",
               "ViewState": "AgIAAFMAAAAAAAAAAAAowF8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-15T20:23:00.127Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-15T20:23:00.127Z"
             },
             {
               "$type": "Document",
@@ -395,8 +387,7 @@
               "RelativeToolTip": "AeroFly\\Controllers\\Models\\Booking.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAYwA8AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-15T20:20:27.993Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-15T20:20:27.993Z"
             },
             {
               "$type": "Document",
@@ -456,8 +447,7 @@
               "RelativeToolTip": "AeroFly\\DTOs\\Flight\\FlightDto.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAAxwAYAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-13T16:11:45.693Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-13T16:11:45.693Z"
             },
             {
               "$type": "Document",
